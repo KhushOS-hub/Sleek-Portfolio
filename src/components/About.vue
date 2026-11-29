@@ -4,21 +4,16 @@ const author = "Hey, I'm Kushagra Gupta, a software developer from India who lov
 </script>
 
 <template>
-    <div class="border border-black rounded-md p-3 w-full h-full flex flex-col justify-center">
+    <div class="border border-black rounded-md p-4 sm:p-6 w-full h-full flex flex-col justify-center">
 
-        <div class="text-center">
+        <div class="flex-1 text-left min-w-0 flex flex-col justify-center">
+            <h2 class="text-base sm:text-lg font-medium text-orange-600">
+                {{ about }}
+            </h2>
 
-            <!-- Name -->
-            <div class="flex-1 text-left min-w-0">
-                <h2 class="text-base font-medium md:text-lg sm:text-sm text-orange-600">
-                    {{ about }}
-                </h2>
-
-                <p class="text-xs sm:text-sm md:text-xs lg:text-sm ">
-                    {{ author }}
-                </p>
-            </div>
-
+            <p class="mt-1 text-xs sm:text-sm leading-relaxed">
+                {{ author }}
+            </p>
         </div>
 
     </div>

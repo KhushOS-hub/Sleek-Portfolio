@@ -5,23 +5,23 @@ const since = "since 2006"
 </script>
 
 <template>
-    <div class="border border-black rounded-md p-9 w-full h-full">
+    <div class="border border-black rounded-md p-5 sm:p-7 md:p-9 w-full h-full flex flex-col justify-between">
 
         <!-- Top row: Profile Info -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 sm:gap-4">
 
             <!-- Profile Picture -->
-            <div class="size-20 shrink-0 rounded-full border border-black overflow-hidden">
+            <div class="size-16 sm:size-20 shrink-0 rounded-full border border-black overflow-hidden">
                 <img src="../assets/images/mee.jpeg" alt="Khush" class="w-full h-full object-cover">
             </div>
 
             <!-- Name -->
             <div class="flex-1 text-right min-w-0">
-                <h2 class="text-base font-medium md:text-lg sm:text-sm">
+                <h2 class="text-base sm:text-lg font-medium truncate">
                     {{ name }}
                 </h2>
 
-                <p class="text-xs sm:text-sm md:text-xs lg:text-sm  text-orange-600">
+                <p class="text-xs sm:text-sm text-orange-600">
                     {{ since }}
                 </p>
             </div>
@@ -31,7 +31,7 @@ const since = "since 2006"
         <!-- Bottom row: Description and Social Links -->
         <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
 
-            <p class="text-sm md:text-[12px]">
+            <p class="text-xs sm:text-sm">
                 {{ description }}
             </p>
 

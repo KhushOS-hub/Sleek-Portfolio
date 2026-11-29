@@ -1,5 +1,5 @@
 <template>
-    <nav class="w-full bg-white text-black">
+    <nav class="w-full shrink-0 bg-white text-black">
         <div class="mx-auto flex max-w-5xl items-center justify-end px-4 sm:px-6 py-4">
 
             <ul class="flex items-center gap-4 sm:gap-7">
