@@ -4,6 +4,10 @@ defineProps({
     type: Boolean,
     default: false,
   },
+  isLeavingResume: {
+    type: Boolean,
+    default: false,
+  },
 })
 
 const emit = defineEmits(['navigate'])
@@ -35,6 +39,7 @@ const handleNavClick = (event, path, animateResume = false) => {
                 v-if="isResumePage"
                 href="/"
                 @click="handleNavClick($event, '/')"
+                :class="{ 'home-button-leave pointer-events-none': isLeavingResume }"
                 class="inline-block border border-black rounded-md
                        px-2 py-1 text-xs
                        sm:px-3 sm:py-1.5 sm:text-sm
@@ -69,3 +74,26 @@ const handleNavClick = (event, path, animateResume = false) => {
         </div>
     </nav>
 </template>
+
+<style scoped>
+.home-button-leave {
+  animation: home-vanish 0.4s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes home-vanish {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-button-leave {
+    animation: none;
+  }
+}
+</style>

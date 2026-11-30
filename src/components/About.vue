@@ -1,6 +1,6 @@
 <script setup>
 const about = "About"
-const author = "Hey, I'm Kushagra Gupta, a software developer from India who loves building, creating, and exploring new ideas. I believe in constant growth and making things that matter. And as Almight said to deku Young Man, You too can become a Hero."
+const author = "Hey, I'm Kushagra Gupta, a software developer from India who loves building, creating, and exploring new ideas. I believe in constant growth and making things that matter."
 </script>
 
 <template>
